@@ -6,22 +6,8 @@ I’m an Junior Information Technology student at Batangas State University Lipa
 ---
 
 ## ⚙️ Tech Toolkit
-![Python](https://skills.syvixor.com/api/icons?perline=8&i=python)
-![Flask](https://skills.syvixor.com/api/icons?perline=8&i=flask)
-![Java](https://skills.syvixor.com/api/icons?perline=8&i=java)
-![HTML5](https://skills.syvixor.com/api/icons?perline=8&i=html)
-![CSS3](https://skills.syvixor.com/api/icons?perline=8&i=css)
-![JavaScript](https://skills.syvixor.com/api/icons?perline=8&i=javascript)
-![MongoDB](https://skills.syvixor.com/api/icons?perline=8&i=mongodb)
-![MySQL](https://skills.syvixor.com/api/icons?perline=8&i=mysql)
-![SQLite](https://skills.syvixor.com/api/icons?perline=8&i=sqlite) 
-![Git](https://skills.syvixor.com/api/icons?perline=8&i=gitbash)
-![GitHub](https://skills.syvixor.com/api/icons?perline=8&i=github)
-![Visual Studio Code](https://skills.syvixor.com/api/icons?perline=8&i=visualstudiocode)
-![Render](https://skills.syvixor.com/api/icons?perline=8&i=render)
-![SAP](https://skills.syvixor.com/api/icons?i=sap&perline=12&radius=40)
 
-
+![Skill Icons](https://skills.syvixor.com/api/icons?i=python,java,javascript,flask,fastapi,css,tailwindcss,typescript,reactjs,mysql,mongodb,postgresql,sqlite,sap,powerbi,git,render,vercel,visualstudiocode,kaggle,huggingface&perline=8&radius=30)
 ---
 ## 🌐 My Own Portfolio
 
