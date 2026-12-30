@@ -7,7 +7,7 @@ I’m an Junior Information Technology student at Batangas State University Lipa
 
 ## ⚙️ Tech Toolkit
 
-![Skill Icons](https://skills.syvixor.com/api/icons?i=python,java,javascript,flask,fastapi,css,tailwindcss,typescript,reactjs,mysql,mongodb,postgresql,sqlite,sap,powerbi,git,render,vercel,visualstudiocode,kaggle,huggingface&perline=8&radius=30)
+![Skill Icons](https://skills.syvixor.com/api/icons?i=python,php,java,javascript,flask,fastapi,css,tailwindcss,typescript,reactjs,mysql,mongodb,postgresql,sqlite,sap,powerbi,git,render,vercel,visualstudiocode,kaggle,huggingface,figma&perline=12&radius=35)
 ---
 ## 🌐 My Own Portfolio
 
