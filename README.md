@@ -11,12 +11,12 @@ I’m an Junior Information Technology student at Batangas State University Lipa
 ---
 ## 🌐 My Own Portfolio
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-jahm.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mayciii.vercel.app/)
 
 ---
 ## 💻 My Socials
 [![Linkedin](https://skills.syvixor.com/api/icons?i=linkedin&perline=12&radius=40)](https://www.linkedin.com/in/maysigriddimaano/)
-[![Instagram](https://skills.syvixor.com/api/icons?i=instagram&perline=12&radius=40)](https://www.instagram.com/sigriddimaano_/?hl=en)
+[![Instagram](https://skills.syvixor.com/api/icons?i=instagram&perline=12&radius=40)](https://www.instagram.com/mayciiiii_/?hl=en)
 
 
 ---
